@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f3ed" />
+    <meta name="description" content="A little invitation to celebrate something beautiful." />
+    <title>A celebration — invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Italiana&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <canvas class="atmosphere" aria-hidden="true"></canvas>
+    <main class="invitation">
+      <nav class="topline"><span>AN INVITATION</span><span class="edition">A DAY TO REMEMBER · 01</span></nav>
+      <section class="hero" aria-labelledby="title">
+        <p class="eyebrow reveal">WITH FULL HEARTS, WE INVITE YOU</p>
+        <h1 id="title" class="reveal">A little<br /><em>celebration</em></h1>
+        <p class="intro reveal">Some moments are made even more beautiful<br class="desktop-only" /> when they are shared with you.</p>
+        <button class="open-button reveal" id="open-invite" type="button" aria-expanded="false">
+          <span class="seal" aria-hidden="true">✳</span><span class="button-label">Discover the details</span><span aria-hidden="true">↗</span>
+        </button>
+        <div class="hero-note reveal"><span>THE BEGINNING OF SOMETHING LOVELY</span><span>SCROLL TO WANDER ↓</span></div>
+      </section>
+      <section class="details" id="details" aria-label="Invitation details">
+        <div class="details-inner">
+          <p class="eyebrow">SAVE A LITTLE SPACE IN YOUR HEART</p>
+          <h2>For a day<br /><em>together.</em></h2>
+          <div class="detail-grid">
+            <div><span class="detail-label">THE DATE</span><p>To be announced<br /><small>We’ll share the date soon</small></p></div>
+            <div><span class="detail-label">THE PLACE</span><p>Somewhere lovely<br /><small>Location coming soon</small></p></div>
+            <div><span class="detail-label">THE PLAN</span><p>Gather · celebrate · linger<br /><small>More details to follow</small></p></div>
+          </div>
+          <a class="rsvp" href="mailto:hello@example.com?subject=Invitation">A note from you <span>↗</span></a>
+        </div>
+      </section>
+      <footer><span>MADE WITH LOVE, FOR YOU</span><span>© <span id="year"></span> · AN OPEN INVITATION</span></footer>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
