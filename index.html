@@ -3,39 +3,54 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f6f3ed" />
-    <meta name="description" content="A little invitation to celebrate something beautiful." />
-    <title>A celebration — invitation</title>
+    <meta name="theme-color" content="#f2ead8" />
+    <meta name="description" content="An invitation to gather, celebrate, and watch something lovely grow." />
+    <title>A garden gathering — an invitation</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Italiana&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   </head>
   <body>
     <canvas class="atmosphere" aria-hidden="true"></canvas>
     <main class="invitation">
-      <nav class="topline"><span>AN INVITATION</span><span class="edition">A DAY TO REMEMBER · 01</span></nav>
-      <section class="hero" aria-labelledby="title">
-        <p class="eyebrow reveal">WITH FULL HEARTS, WE INVITE YOU</p>
-        <h1 id="title" class="reveal">A little<br /><em>celebration</em></h1>
-        <p class="intro reveal">Some moments are made even more beautiful<br class="desktop-only" /> when they are shared with you.</p>
-        <button class="open-button reveal" id="open-invite" type="button" aria-expanded="false">
-          <span class="seal" aria-hidden="true">✳</span><span class="button-label">Discover the details</span><span aria-hidden="true">↗</span>
-        </button>
-        <div class="hero-note reveal"><span>THE BEGINNING OF SOMETHING LOVELY</span><span>SCROLL TO WANDER ↓</span></div>
+      <nav class="topline" aria-label="Site header">
+        <a class="wordmark" href="#top" aria-label="A garden gathering, home"><span class="wordmark-flower" aria-hidden="true">✳</span> THE GARDEN EDITION</a>
+        <a class="top-link" href="#details">THE LITTLE DETAILS <span aria-hidden="true">↘</span></a>
+      </nav>
+
+      <section class="hero" id="top" aria-labelledby="title">
+        <div class="sun-disc" aria-hidden="true"></div>
+        <div class="ornament ornament-top" aria-hidden="true">✳ &nbsp; ✦ &nbsp; ✳</div>
+        <p class="eyebrow reveal">A GATHERING IN GOOD COMPANY</p>
+        <h1 id="title" class="reveal">A garden<br /><em>gathering</em></h1>
+        <p class="intro reveal">A day for slow flowers, long lunches<br class="desktop-only" /> and the people we love most.</p>
+        <a class="details-button reveal" href="#details"><span class="button-flower" aria-hidden="true">✿</span><span>Come wander with us</span><span aria-hidden="true">↘</span></a>
+        <div class="hero-caption reveal"><span>COME AS YOU ARE · STAY A LITTLE</span><span>GROWN WITH LOVE, SHARED WITH YOU</span></div>
+        <span class="side-note side-note-left" aria-hidden="true">A LITTLE WILD · A LITTLE WONDERFUL</span>
+        <span class="side-note side-note-right" aria-hidden="true">IN GOOD COMPANY · ALWAYS</span>
       </section>
-      <section class="details" id="details" aria-label="Invitation details">
-        <div class="details-inner">
-          <p class="eyebrow">SAVE A LITTLE SPACE IN YOUR HEART</p>
-          <h2>For a day<br /><em>together.</em></h2>
+
+      <section class="interlude" aria-label="A small garden note">
+        <span class="interlude-star" aria-hidden="true">✳</span>
+        <p>Every lovely thing<br />begins <em>somewhere.</em></p>
+        <span class="interlude-rule" aria-hidden="true"></span>
+        <p class="interlude-note">Ours begins with you.</p>
+      </section>
+
+      <section class="details" id="details" aria-labelledby="details-title">
+        <div class="details-frame">
+          <div class="details-flourish" aria-hidden="true">❧ &nbsp; ✿ &nbsp; ❧</div>
+          <p class="eyebrow">A PLACE AT THE TABLE, A PATCH OF SUN</p>
+          <h2 id="details-title">Save the<br /><em>lovely day.</em></h2>
           <div class="detail-grid">
-            <div><span class="detail-label">THE DATE</span><p>To be announced<br /><small>We’ll share the date soon</small></p></div>
-            <div><span class="detail-label">THE PLACE</span><p>Somewhere lovely<br /><small>Location coming soon</small></p></div>
-            <div><span class="detail-label">THE PLAN</span><p>Gather · celebrate · linger<br /><small>More details to follow</small></p></div>
+            <article class="detail-card"><span class="detail-icon" aria-hidden="true">☼</span><span class="detail-label">WHEN</span><p>A date to come<br /><small>We’ll let you know soon</small></p></article>
+            <article class="detail-card"><span class="detail-icon" aria-hidden="true">❋</span><span class="detail-label">WHERE</span><p>A place in bloom<br /><small>Location coming soon</small></p></article>
+            <article class="detail-card"><span class="detail-icon" aria-hidden="true">❧</span><span class="detail-label">THE PLAN</span><p>Eat · wander · celebrate<br /><small>And see where the day grows</small></p></article>
           </div>
-          <a class="rsvp" href="mailto:hello@example.com?subject=Invitation">A note from you <span>↗</span></a>
+          <a class="rsvp" href="mailto:hello@example.com?subject=A%20garden%20gathering"><span>Send a little note</span><span aria-hidden="true">↗</span></a>
         </div>
       </section>
-      <footer><span>MADE WITH LOVE, FOR YOU</span><span>© <span id="year"></span> · AN OPEN INVITATION</span></footer>
+      <footer><span>GROWN WITH LOVE, FOR YOU</span><span>A GARDEN GATHERING · <span id="year"></span></span></footer>
     </main>
     <script type="module" src="/src/main.js"></script>
   </body>
